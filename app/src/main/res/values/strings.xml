@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Кринж &amp; Co</string>
+    <string name="crm_subtitle">Центр восстановления сна • Волгоград</string>
+    <string name="legal_disclaimer">Услуги носят информационно-консультационный и образовательно-оздоровительный характер и не являются медицинской помощью</string>
+    <string name="vk_community_url">https://vk.ru/club241842043</string>
+    <string name="local_db_active">Локальная база</string>
+    <string name="font_decrease">Уменьшить шрифт</string>
+    <string name="font_increase">Увеличить шрифт</string>
+    <string name="toggle_theme">Переключить тему</string>
+    <string name="logo_description">Логотип центра восстановления здорового сна Кринж и Ко</string>
+</resources>

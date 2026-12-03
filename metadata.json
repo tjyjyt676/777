@@ -1,0 +1,6 @@
+{
+  "name": "Кринж & Co CRM",
+  "description": "CRM-система центра восстановления здорового сна «Кринж & Co» (Волгоград) с локальной базой данных на устройстве.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
